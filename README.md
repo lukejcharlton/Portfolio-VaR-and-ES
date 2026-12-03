@@ -192,7 +192,3 @@ var-es-stress-test/
 ## Tech
 
 Python, NumPy, pandas, SciPy, `arch`, `yfinance`, Matplotlib, Jupyter.
-
-## Author
-
-Luke Charlton, University of Bath (BSc Economics).
